@@ -120,7 +120,12 @@ export type RelationshipType =
   | 'HAS_COLUMN'
   | 'REFERENCES_TABLE'
   | 'GATED_BY'
-  | 'REGISTERS_EVENT';
+  | 'REGISTERS_EVENT'
+  | 'HAS_FIELD'
+  | 'HAS_RPC'
+  | 'RPC_INPUT'
+  | 'RPC_OUTPUT'
+  | 'REFERENCES_MESSAGE';
 
 export interface GraphNode {
   id: string;

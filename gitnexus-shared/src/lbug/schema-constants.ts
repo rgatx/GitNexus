@@ -72,6 +72,11 @@ export const REL_TYPES = [
   'REFERENCES_TABLE',
   'GATED_BY',
   'REGISTERS_EVENT',
+  'HAS_FIELD',
+  'HAS_RPC',
+  'RPC_INPUT',
+  'RPC_OUTPUT',
+  'REFERENCES_MESSAGE',
 ] as const;
 
 export type RelType = (typeof REL_TYPES)[number];
