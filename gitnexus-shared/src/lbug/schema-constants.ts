@@ -67,6 +67,9 @@ export const REL_TYPES = [
   'ENTRY_POINT_OF',
   'WRAPS',
   'QUERIES',
+  'WRITES',
+  'HAS_COLUMN',
+  'REFERENCES_TABLE',
 ] as const;
 
 export type RelType = (typeof REL_TYPES)[number];
