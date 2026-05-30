@@ -115,7 +115,10 @@ export type RelationshipType =
   | 'HANDLES_TOOL'
   | 'ENTRY_POINT_OF'
   | 'WRAPS'
-  | 'QUERIES';
+  | 'QUERIES'
+  | 'WRITES'
+  | 'HAS_COLUMN'
+  | 'REFERENCES_TABLE';
 
 export interface GraphNode {
   id: string;

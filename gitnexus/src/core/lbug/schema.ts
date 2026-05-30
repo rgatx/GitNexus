@@ -330,6 +330,7 @@ CREATE REL TABLE ${REL_TABLE_NAME} (
   FROM Function TO Tool,
   FROM Method TO Tool,
   FROM CodeElement TO Community,
+  FROM CodeElement TO CodeElement,
   FROM Interface TO Community,
   FROM Interface TO Function,
   FROM Interface TO Method,
