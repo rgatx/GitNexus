@@ -118,7 +118,9 @@ export type RelationshipType =
   | 'QUERIES'
   | 'WRITES'
   | 'HAS_COLUMN'
-  | 'REFERENCES_TABLE';
+  | 'REFERENCES_TABLE'
+  | 'GATED_BY'
+  | 'REGISTERS_EVENT';
 
 export interface GraphNode {
   id: string;

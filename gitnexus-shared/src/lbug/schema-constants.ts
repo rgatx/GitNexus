@@ -70,6 +70,8 @@ export const REL_TYPES = [
   'WRITES',
   'HAS_COLUMN',
   'REFERENCES_TABLE',
+  'GATED_BY',
+  'REGISTERS_EVENT',
 ] as const;
 
 export type RelType = (typeof REL_TYPES)[number];
