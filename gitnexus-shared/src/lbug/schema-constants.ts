@@ -77,6 +77,8 @@ export const REL_TYPES = [
   'RPC_INPUT',
   'RPC_OUTPUT',
   'REFERENCES_MESSAGE',
+  'FIELD_TYPE',
+  'MAPS_TO',
 ] as const;
 
 export type RelType = (typeof REL_TYPES)[number];

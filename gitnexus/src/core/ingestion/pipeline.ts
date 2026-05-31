@@ -32,6 +32,7 @@ import {
   dieselPhase,
   featureflagPhase,
   protoPhase,
+  graphqlPhase,
   crossFilePhase,
   scopeResolutionPhase,
   mroPhase,
@@ -150,6 +151,7 @@ function buildPhaseList(options?: PipelineOptions): PipelinePhase[] {
     dieselPhase,
     featureflagPhase,
     protoPhase,
+    graphqlPhase,
     crossFilePhase,
     scopeResolutionPhase,
   ];

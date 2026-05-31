@@ -18,6 +18,7 @@ export { ormPhase, type ORMOutput } from './orm.js';
 export { dieselPhase, type DieselOutput } from './diesel.js';
 export { featureflagPhase, type FeatureFlagOutput } from './featureflag.js';
 export { protoPhase, type ProtoOutput } from './proto.js';
+export { graphqlPhase, type GraphqlOutput } from './graphql.js';
 export { crossFilePhase, type CrossFileOutput } from './cross-file.js';
 export {
   scopeResolutionPhase,

@@ -125,7 +125,9 @@ export type RelationshipType =
   | 'HAS_RPC'
   | 'RPC_INPUT'
   | 'RPC_OUTPUT'
-  | 'REFERENCES_MESSAGE';
+  | 'REFERENCES_MESSAGE'
+  | 'FIELD_TYPE'
+  | 'MAPS_TO';
 
 export interface GraphNode {
   id: string;
