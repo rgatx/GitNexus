@@ -72,6 +72,7 @@ export const REL_TYPES = [
   'REFERENCES_TABLE',
   'GATED_BY',
   'REGISTERS_EVENT',
+  'HAS_SETTING',
   'HAS_FIELD',
   'HAS_RPC',
   'RPC_INPUT',
