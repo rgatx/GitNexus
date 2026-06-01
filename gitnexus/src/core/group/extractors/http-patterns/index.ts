@@ -1,6 +1,7 @@
 import * as path from 'node:path';
 import { isBladeTemplateFilename } from 'gitnexus-shared';
 import type { HttpLanguagePlugin } from './types.js';
+import { CSHARP_HTTP_PLUGIN } from './csharp.js';
 import { JAVA_HTTP_PLUGIN } from './java.js';
 import { KOTLIN_HTTP_PLUGIN } from './kotlin.js';
 import { GO_HTTP_PLUGIN } from './go.js';
@@ -33,6 +34,7 @@ export type {
  */
 const REGISTRY: Record<string, HttpLanguagePlugin> = {
   '.java': JAVA_HTTP_PLUGIN,
+  '.cs': CSHARP_HTTP_PLUGIN,
   '.go': GO_HTTP_PLUGIN,
   '.py': PYTHON_HTTP_PLUGIN,
   '.php': PHP_HTTP_PLUGIN,
@@ -61,7 +63,7 @@ if (KOTLIN_HTTP_PLUGIN) {
  * regex fallback for them was never very accurate. The graph-assisted
  * Strategy A still handles them via the ingestion pipeline.
  */
-export const HTTP_SCAN_GLOB = '**/*.{ts,tsx,js,jsx,java,kt,kts,go,py,php}';
+export const HTTP_SCAN_GLOB = '**/*.{ts,tsx,js,jsx,java,kt,kts,cs,go,py,php}';
 
 /**
  * Return the HTTP plugin registered for the given file's extension,
